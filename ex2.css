@@ -1,0 +1,70 @@
+img{
+    height:80px;
+    width:80px;
+}
+body{
+    background-color:antiquewhite;
+}
+#onty{
+    align-items: center;
+    margin: auto;
+    margin-left: 150px;;
+}
+table,tr,td{
+    border:2px solid black;
+    border-collapse: collapse;
+}
+th{
+    border:1px solid white;
+    border-collapse: collapse;
+    height: 50px;;
+    align-items: center;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+td{
+    align-items: center;
+    text-align: center;
+}
+table{
+    width: 1200px;
+    height: 700px;
+    
+}
+#chatgpt
+{
+    background-color: lightgreen;
+    color: black;
+}
+#claude{
+    background-color: lightcoral;
+    color: black;
+}
+#bard{
+    background-color: lightblue;
+    color: black;
+}
+#copilot{
+    background-color: lightsalmon;
+}
+#jasper{
+    background-color: blueviolet;
+    color: white;
+}
+pre{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+a{
+    color: black;
+}
+a:visited:hover {
+    color:red;
+}
+a:hover{
+    color:darkblue;
+}
+#ex{
+    width:90px;;
+}
