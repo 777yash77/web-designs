@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal info</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <h1 >Personal details</h1>
+    <br><br>
+    <div id="info">
+        <form onsubmit="return proceed()" action="terms.html">
+            <script>
+function proceed() {
+  if (confirm("Do you want to proceed?")) {
+    alert("Successful");
+    return true; // allow form to continue
+  }
+  return false; // stop form if cancel
+}
+</script>
+            <input type="reset" id="res">
+            <br><br>
+<label for="fname">First Name</label>
+            <input placeholder="Ex:suresh" id="fname" type="text" pattern="[a-zA-Z]+" required>
+            <br>
+            <br>
+            <label for="lname">Last Name</label>
+            <input placeholder="Ex:Das" type="text" id="lname" pattern="[a-zA-z]+" required>
+            <br><br>
+            <label for="phone">Phone number</label>
+            <input type="number" id="phone" pattern="[0-9]+{10}" required >
+            <br><br>
+            <label for="DOB">Date-of-Birth</label>
+            <input id="DOB" type="date"  required >
+            <br>
+            <br>
+            <label for="email">E-mail</label>
+            <input type="email" id="email">
+            <br><br>
+            <label for="">Enter atleast 2 hobbies below </label>
+            <br><br>
+            <input type="checkbox" id="Coding" >
+            <label for="Coding">Coding</label>
+              <input type="checkbox" id="Cycling">
+            <label for="Cycling">Cycling</label>
+             <input type="checkbox" id="Swimming">
+            <label for="Swimming">Swimming</label>
+                <input type="checkbox" id="Video games">
+            <label for="Video games">Video-Games</label>
+          
+            <br>
+             <input type="checkbox" id="other">
+            <label for="other">Other</label>
+              
+            <br><br>
+          <hr>
+            <input type="checkbox" id="terms" required>
+             <a href="win.html" target="_blank">Terms and Conditions</a>
+           
+           <br><br>
+             <input type="submit" id="sub">
+        </form>
+    </div>
+</body>
+</html>

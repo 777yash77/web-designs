@@ -1,0 +1,60 @@
+h1{
+    text-align: center;
+    color: white;
+}
+body{
+    background-color: black;
+}
+
+#info{
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    height: 500px;
+    width: 500px;
+    margin: auto;
+    border-radius: 30px;
+    padding: 20px;
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+    
+}
+input{
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color:white;
+    
+    margin-left:10px;
+    
+}
+#sub{
+   
+    height: 30px;
+    width: 90px;
+    color: black;
+    background-color:white;
+     cursor: pointer;
+     border-radius:5px;;
+}
+#sub:hover{
+    height: 35px;
+    width: 105px;
+    color: white;
+    background-color:black;
+}
+#res
+{
+    height: 30px;
+    width: 90px;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+    border-radius: 5px;
+
+}
+#res:hover{
+    height:35px;
+    width:105px;
+    color: black;
+    background-color: white;
+}
